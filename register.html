@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome CDN -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="required-notice">
+            <p class="required">Fields marked with <span class="star">*</span> are mandatory</p>
+        </div>
+
+        <div class="card">
+            <!-- Top Progress Bar -->
+            <div class="progress-bar">
+                <div class="step" id="step-1">
+                    <div class="step-icon">1</div>
+                </div>
+                <div class="step" id="step-2">
+                    <div class="step-icon">2</div>
+                </div>
+                <div class="step" id="step-3">
+                    <div class="step-icon">3</div>
+                </div>
+                <div class="step" id="step-4">
+                    <div class="step-icon">4</div>
+                </div>
+                
+            </div>
+
+            <!-- Form Content -->
+            <form id="registration-form">
+                <!-- Step 1: Personal Information -->
+                <div class="form-step" id="step-content-1">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-user"></i>  <!-- User Icon for Step 1 -->
+                    </div>
+                    <h2>Personal Details</h2>
+                    <p>Please provide your information</p>
+                    <div class="input-group">
+                        <label for="name" class="required">Full Name<span class="star">*</span></label>
+                        <input type="text" id="name" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="email" class="required">Email Address<span class="star">*</span></label>
+                        <input type="email" id="email" placeholder="your@email.com" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="phone" class="required">Phone Number<span class="star">*</span></label>
+                        <input type="tel" id="phone" placeholder="+(27) 00-000-0000" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="id" class="required">ID Number<span class="star">*</span></label>
+                        <input type="text" id="id" placeholder="Enter your ID number" required>
+                    </div>
+                </div>
+
+                <!-- Step 2: Course Information -->
+                <div class="form-step" id="step-content-2">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-book"></i>  <!-- Book Icon for Step 2 -->
+                    </div>
+                    <h2>Course Selection</h2>
+                    <p>Choose your learning path</p>
+                    <div class="input-group">
+                        <label for="partner" class="required">Partner Details<span class="star">*</span></label>
+                        <input type="text" id="partner" placeholder="Enter partner details" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="products" class="required">Products <span class="star">*</span></label>
+                        <input type="text" id="products" placeholder="Enter products" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="course-code" class="required">Course Code<span class="star">*</span></label>
+                        <input type="text" id="course-code" placeholder="Enter course code" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="start-date" class="required">Start Date</label>
+                        <input type="date" id="start-date" required>
+                    </div>
+
+                    <!-- Study Mode -->
+    <div class="input-group">
+        <label for="study-mode" class="required">Study Mode<span class="star">*</span></label>
+        <div class="radio-card-group">
+            <div class="radio-card">
+                <input type="radio" id="online" name="study-mode" value="online" required>
+                <label for="online">Online</label>
+            </div>
+            <div class="radio-card">
+                <input type="radio" id="in-person" name="study-mode" value="in-person" required>
+                <label for="in-person">In-Person</label>
+            </div>
+        </div>
+    </div>
+
+    <!-- Other Courses -->
+    <div class="input-group">
+        <label for="other-courses" class="required">Which other courses captured your interest?</label>
+        <input type="text" id="other-courses" name="other-courses" placeholder="Enter other course details" required>
+    </div>
+</div>
+                </div>
+
+                <!-- Step 3: Accessibility and Special Needs -->
+                <div class="form-step" id="step-content-3">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-accessible-icon"></i>  <!-- Accessibility Icon for Step 3 -->
+                    </div>
+                    <h2>Accessibility and Special Needs</h2>
+                    <p>Provide details of any special needs or requests</p>
+
+                    <div class="input-group">
+                        <label for="special-requirements">Special Requirements:</label>
+                        <input type="text" id="special-requirements" name="special-requirements" placeholder="Describe special needs or resources required">
+                    </div>
+                    <div class="input-group">
+                        <label for="dietary-needs">Dietary Needs:</label>
+                        <input type="text" id="dietary-needs" name="dietary-needs" placeholder="Specify any dietary requirements">
+                    </div>
+                    <div class="input-group">
+                        <label for="accessibility-needs">Accessibility Needs:</label>
+                        <input type="text" id="accessibility-needs" name="accessibility-needs" placeholder="Provide any accessibility requests">
+                    </div>
+                    <div class="input-group">
+                        <label for="other-accessibility">Other:</label>
+                        <input type="text" id="other-accessibility" name="other-accessibility" placeholder="Other needs">
+                    </div>
+                </div>
+
+                <!-- Step 4: Payment Information -->
+                <div class="form-step" id="step-content-4">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-credit-card"></i>  <!-- Credit Card Icon for Step 4 -->
+                    </div>
+                    <h2>Payment Details</h2>
+                    <p>Select your payment method</p>
+
+   <!-- Payment Method -->
+<div class="input-group">
+    <label for="payment-method" class="required">Payment Method<span class="star">*</span></label>
+    <div class="radio-card-group">
+        <div class="radio-card">
+            <input type="radio" id="bank-transfer" name="payment-method" value="Bank Transfer" required>
+            <label for="bank-transfer">Bank Transfer</label>
+        </div>
+        <div class="radio-card">
+            <input type="radio" id="credit-card" name="payment-method" value="Credit Card" required>
+            <label for="credit-card">Credit Card</label>
+        </div>
+        <div class="radio-card">
+            <input type="radio" id="other" name="payment-method" value="Other" required>
+            <label for="other">Other</label>
+        </div>
+    </div>
+</div>
+
+<!-- Total Amount -->
+<div class="input-group">
+    <label for="total-amount" class="required">Total Amount<span class="star">*</span></label>
+    <input type="text" id="total-amount" name="total-amount" placeholder="Enter amount" required>
+</div>
+
+<!-- Bank Transfer Details (visible only when Bank Transfer is selected) -->
+<div id="bank-transfer-details" class="payment-details" style="display: none;">
+    <div class="input-group">
+        <label for="bank-name" class="required">Bank Name</label>
+        <input type="text" id="bank-name" name="bank-name" placeholder="Enter bank name" required>
+    </div>
+    <div class="input-group">
+        <label for="account-number" class="required">Account Number</label>
+        <input type="text" id="account-number" name="account-number" placeholder="Enter account number" required>
+    </div>
+    <div class="input-group">
+        <label for="routing-number">Routing Number (if applicable)</label>
+        <input type="text" id="routing-number" name="routing-number" placeholder="Enter routing number">
+    </div>
+</div>
+
+<!-- Credit Card Details (visible only when Credit Card is selected) -->
+<div id="credit-card-details" class="payment-details" style="display: none;">
+    <div class="input-group">
+        <label for="card-number" class="required">Card Number</label>
+        <input type="text" id="card-number" name="card-number" placeholder="Enter card number" required>
+    </div>
+    <div class="input-group">
+        <label for="expiration-date" class="required">Expiration Date</label>
+        <input type="text" id="expiration-date" name="expiration-date" placeholder="MM/YY" required>
+    </div>
+    <div class="input-group">
+        <label for="cvv" class="required">CVV</label>
+        <input type="text" id="cvv" name="cvv" placeholder="Enter CVV" required>
+    </div>
+    <div class="input-group">
+        <label for="cardholder-name" class="required">Cardholder Name</label>
+        <input type="text" id="cardholder-name" name="cardholder-name" placeholder="Enter cardholder name" required>
+    </div>
+</div>
+
+<!-- Other Payment Method Details (visible only when Other is selected) -->
+<div id="other-details" class="payment-details" style="display: none;">
+    <div class="input-group">
+        <label for="other-method" class="required">Other Payment Method</label>
+        <input type="text" id="other-method" name="other-method" placeholder="Describe payment method" required>
+    </div>
+</div>
+
+    <!-- Company Sponsorship -->
+    <div class="input-group">
+        <label for="company-sponsorship" class="required">Company Sponsorship<span class="star">*</span></label>
+        <div class="radio-card-group">
+            <div class="radio-card">
+                <input type="radio" id="sponsorship-yes" name="sponsorship" value="Yes" required>
+                <label for="sponsorship-yes">Yes</label>
+            </div>
+            <div class="radio-card">
+                <input type="radio" id="sponsorship-no" name="sponsorship" value="No" required>
+                <label for="sponsorship-no">No</label>
+            </div>
+        </div>
+    </div>
+
+   
+</div>
+
+
+                <!-- Step 5: Legal Information and Declarations -->
+                <div class="form-step" id="step-content-5">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-gavel"></i>  <!-- Legal Icon for Step 5 -->
+                    </div>
+                    <div class="form-section">
+                        <h2>Legal Information and Declarations</h2>
+                    
+                        <!-- Terms and Conditions Agreement -->
+                        <div class="input-group">
+                            <p>
+                                Terms and Conditions: Enrollment is subject to availability. Full payment is required before the course start date.
+                                Cancellations must be made at least 7 days prior to ensure a refund. 
+                                We reserve the right to change course dates if necessary.
+                            </p>
+                            <div class="radio-card-group">
+                                <div class="radio-card">
+                                    <input type="radio" id="agree" name="terms" value="Agree" required>
+                                    <label for="agree">Agree</label>
+                                </div>
+                                <div class="radio-card">
+                                    <input type="radio" id="disagree" name="terms" value="Disagree" required>
+                                    <label for="disagree">Disagree</label>
+                                </div>
+                            </div>
+                        </div>
+                    
+                        <!-- Declaration -->
+                        <div class="input-group">
+                            <p>I hereby declare that the information provided is accurate and complete to the best of my knowledge.</p>
+                            <div class="radio-card-group">
+                                <div class="radio-card">
+                                    <input type="radio" id="declaration-yes" name="declaration" value="Yes" required>
+                                    <label for="declaration-yes">Yes, I declare</label>
+                                </div>
+                                <div class="radio-card">
+                                    <input type="radio" id="declaration-no" name="declaration" value="No" required>
+                                    <label for="declaration-no">No, I do not declare</label>
+                                </div>
+                            </div>
+                        </div>
+                    
+                        <!-- GDPR Consent -->
+                        <div class="input-group">
+                            <p>By using our services, you consent to our processing of your personal data in line with our privacy policy.</p>
+                            <div class="radio-card-group">
+                                <div class="radio-card">
+                                    <input type="radio" id="gdpr-yes" name="gdpr" value="Yes" required>
+                                    <label for="gdpr-yes">Yes, I consent</label>
+                                </div>
+                                <div class="radio-card">
+                                    <input type="radio" id="gdpr-no" name="gdpr" value="No" required>
+                                    <label for="gdpr-no">No, I do not consent</label>
+                                </div>
+                            </div>
+                        </div>
+                    
+                        <!-- Marketing Consent -->
+                        <div class="input-group">
+                            <p>Would you like to receive promotional information about our courses and services?</p>
+                            <div class="radio-card-group">
+                                <div class="radio-card">
+                                    <input type="radio" id="marketing-yes" name="marketing" value="Yes" required>
+                                    <label for="marketing-yes">Yes</label>
+                                </div>
+                                <div class="radio-card">
+                                    <input type="radio" id="marketing-no" name="marketing" value="No" required>
+                                    <label for="marketing-no">No</label>
+                                </div>
+                            </div>
+                        </div>
+                    
+                        <!-- Signature -->
+                        <div class="input-group">
+                            <label for="signature" class="required">Signature (Type your name)<span class="star">*</span></label>
+                            <input type="text" id="signature" name="signature" placeholder="Type your name" required>
+                        </div>
+
+        
+                    </div>
+                    
+                </div>
+                <!-- Navigation Buttons -->
+                <div class="form-navigation">
+                    <button type="button" id="prev-btn" class="nav-btn">Previous</button>
+                    <button type="button" id="next-btn" class="nav-btn">Next</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
